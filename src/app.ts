@@ -11,7 +11,7 @@ const app: FastifyInstance = Fastify({
 });
 
 app.register(cors, {
-  origin: true,
+  origin: 'https://fin-cast-interface.vercel.app',
   methods: [ 'GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS' ]
 });
 
